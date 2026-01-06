@@ -1,8 +1,5 @@
 type: remote_edu
 files:
-  - name: main.js
-    visible: true
-    learner_created: false
   - name: tests.py
     visible: true
     learner_created: false
