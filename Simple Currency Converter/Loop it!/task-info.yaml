@@ -1,0 +1,11 @@
+type: remote_edu
+files:
+  - name: stage2.js
+    visible: true
+    learner_created: false
+  - name: tests.py
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/231/stages/1160/implement#comment
+status: Failed
+record: 4

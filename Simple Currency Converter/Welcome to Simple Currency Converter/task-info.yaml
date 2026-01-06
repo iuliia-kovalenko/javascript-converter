@@ -1,0 +1,11 @@
+type: remote_edu
+files:
+  - name: main.js
+    visible: true
+    learner_created: false
+  - name: tests.py
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/231/stages/1157/implement#comment
+status: Solved
+record: 1
